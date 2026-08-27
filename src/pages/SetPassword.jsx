@@ -1,9 +1,14 @@
 import { Eye, EyeOff, LockKeyhole } from "lucide-react";
 import { useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import {
+  useNavigate,
+  useSearchParams,
+} from "react-router-dom";
+// import { Link, useSearchParams } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 
 export default function SetPassword() {
+  const navigate = useNavigate();
   const [params] = useSearchParams();
   const { setPassword } = useAuth();
   const [showPassword, setShowPassword] = useState(false);
@@ -62,7 +67,20 @@ export default function SetPassword() {
           {!done ? (
             <button type="submit" className="btn-gold mt-5 w-full justify-center">Set Password</button>
           ) : (
-            <Link to="/" className="btn-gold mt-5 flex w-full justify-center">Open Login</Link>
+            <button
+                type="button"
+                onClick={() =>
+                  navigate("/", {
+                    state: {
+                      openLogin: true,
+                    },
+                  })
+                }
+                className="btn-gold mt-5 flex w-full justify-center"
+              >
+                Open Login
+              </button>
+            // <Link to="/" className="btn-gold mt-5 flex w-full justify-center">Open Login</Link>
           )}
         </form>
       </div>

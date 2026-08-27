@@ -69,9 +69,9 @@ export default function Header({ onSearch, onLoginRequired }) {
           <div className="shrink-0">
             <Link to="/" className="block">
               <img
-                src="/logo.svg"
+                src="/logo1.jpg"
                 alt="School Uniforms"
-                className="h-12 w-auto"
+                className="h-14 w-auto"
               />
             </Link>
           </div>

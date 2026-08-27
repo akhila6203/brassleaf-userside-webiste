@@ -11,9 +11,9 @@ export default function Footer() {
             ===================================================== */}
         <div>
           <img
-            src="/logo.svg"
+            src="/logo2.jpg"
             alt="Brass Leaf Uniforms"
-            className="mb-5 h-12 w-auto rounded-lg bg-white p-1"
+            className="mb-5 h-16 width-26 w-auto rounded-lg  p-1"
           />
 
           <p className="max-w-sm text-[15px] leading-7 text-slate-300">
